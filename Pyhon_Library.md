@@ -1,4 +1,8 @@
 # Python 安装
+## 1.安装pyqt5
+## 2.罗伟富设计模式
+
+
 ## 安装PyQt5
 ###### Pyqt5.6 exe是适配python3.5的，现在Anaconda已经python3.6了，如果安装这个exe，会导致Anaconda Nevigator 和spyder打不开，经过几番询问度娘和谷哥，发现从Pyqt5.7开始，不会再提供exe的版本。
 ## Anaconda 中默认的python3.6降为python 3.5(WIN 7 支持）
@@ -36,4 +40,26 @@
 > `pip install pyqt5-tools`
 ###### 转换文件
 > `pyuic5 -o mian.py mainwindow.ui`
+
+## 罗伟富设计模式
+* 监听模式
+* 适配模式
+* 状态模式
+* 单例模式
+* 职责模式
+* 中介模式
+* 代理模式
+* 装饰模式
+* 工厂模式
+* 迭代模式
+* 策咯模式
+* 命令模式
+* 备忘模式
+* 享元模式
+* 外观模式
+* 访问模式
+* 设计模式
+* 过滤器模式
+* 对象池技术
+* 回调机制
 
