@@ -4,3 +4,4 @@
 
 [PyQt基础教程](https://www.jianshu.com/nb/14146618?order_by=seq)
 
+[PyQt5官方手册](http://pyqt.sourceforge.net/Docs/PyQt5/)
