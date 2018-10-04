@@ -37,3 +37,5 @@
 > `pip install pyqt5-tools`
 ###### 转换文件
 > `pyuic5 -o mian.py mainwindow.ui`
+##### 如何在pyqt生成的码源下实现将界面与代码分离同时显示界面
+[界面与代码分离](https://blog.csdn.net/zd0303/article/details/50261481)
