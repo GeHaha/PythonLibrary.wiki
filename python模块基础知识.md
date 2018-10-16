@@ -3,3 +3,26 @@
 ##### 3.3版本后：ASCII —— 现在只有unicode字符串被a2b_*接受，
 * a2b_uu(string) 
 ###### 将一行uuencode数据转换回二进制并返回二进制数据。每行通常包含45（二进制）字节，除了最后一行。
+* b2a_uu(data, *,backtick= False)
+###### 将二进制数据转换为一行ASCII字符，返回值为转换后的行，包括换行字符。
+* b2a_base64(data,newline = True)
+###### 将二进制数据转换为base64编码中的ASCII字符行。返回值是转换后的行，如果换行为true，则包括换行字符，该函数的输出符合RFC 3548
+* a2b_qp(data,header = False)
+###### 将可引用打印数据块转换回二进制数据并返回二进制数据。一次可以传递多个行。如果可选参数标头存在且为真，下划线将被解码为空格。
+* b2a_qb(data, quotetabs=False, istext=True, header=False)
+###### 将二进制数据转换为一行ASCII字符的可引用打印编码。返回值是转换后的行。如果可选参数quotetabs存在且为真，那么所有制表符和空格都将被编码。如果可选参数istext存在且为true，则不会对换行进行编码，但会对尾随空格进行编码。如果可选参数标头存在且为真，空格将被编码为每个RFC 1522的下划线。如果可选参数标头存在且为false，换行符也会被编码;否则，换行可能损坏二进制数据
+* a2b_hqx(string)
+###### 将binhex4格式的ASCII数据转换为二进制，无需进行rl解压。字符串应该包含完整的二进制字节，或者(对于binhex4数据的最后一部分)其余的字节为零
+* rledecode_hqx(data)
+###### 按照binhex4标准，对数据执行rl -解压缩。该算法使用字节后的0x90作为重复指示器，后面是计数.计数0指定字节值0x90.例程返回已解压缩的数据，除非数据输入数据以孤立的重复指示器结束，在这种情况下会引发不完整的异常。
+* crc32(data[,value])
+###### 计算CRC-32，数据的32位校验和，从初始值CRC开始,默认的初始CRC为0。该算法与ZIP文件校验和一致.由于该算法是为校验和算法而设计的，因此不适合作为一般的哈希算法使用。使用如下:
+> print(binascii.crc32(b"hello world"))
+
+>  #Or, in two pieces:
+
+> crc = binascii.crc32(b"hello")
+
+> crc = binascii.crc32(b" world", crc)
+
+> print('crc32 = {:#010x}'.format(crc))
