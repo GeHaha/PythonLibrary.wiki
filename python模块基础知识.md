@@ -26,3 +26,17 @@
 > crc = binascii.crc32(b" world", crc)
 
 > print('crc32 = {:#010x}'.format(crc))
+* b2a_hex(data)/hexlify(data)
+###### 返回二进制数据的十六进制表示形式。将数据的每个字节转换为相应的两位数十六进制表示形式。因此返回的bytes对象是数据长度的两倍。
+* a2b_hex(hexstr)/unhexlify(hexstr)
+###### 返回十六进制字符串hexstr所表示的二进制数据。这个函数是b2a_hex()的倒数。hexstr必须包含偶数个十六进制数字(可以是大小写)，否则会引发错误异常。
+####  参见
+* base64
+###### 支持基于16、32、64和85的符合RFC的base64样式编码。
+* binhex
+###### 支持在Macintosh电脑上使用的binhex格式。
+* uu
+###### 支持在Unix上使用的UU编码。
+* quopri
+###### 支持MIME电子邮件消息中使用的可引用打印编码。
+
