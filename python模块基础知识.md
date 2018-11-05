@@ -36,7 +36,25 @@
 * binhex
 ###### 支持在Macintosh电脑上使用的binhex格式。
 * uu
-###### 支持在Unix上使用的UU编码。
+###### 支持在Unix上使用的UU编
 * quopri
 ###### 支持MIME电子邮件消息中使用的可引用打印编码。
 
+## 2.python 面向对象
+##### 构造函数
+> def__init__(self,[....):
+##### 析构函数（就是垃圾回收机制，当要消除函数可以调用）
+> def__del__(self,[....):
+##### 两个内建函数
+* dir（） 返回对象的属性
+* type（） 获取对象的类型
+#### 定义类的属性
+##### 直接在类里定义(这个类所有可以用)
+> class Programer(object):
+      sex = 'male'
+##### 在构造函数里定义
+> class Programer(object):
+>     def __init__(self,name,age,weight):
+>         self.name = name---可以公开访问
+>         self._age = age---这个类的私有属性，但是也可以访问
+>         self.__weight = weight----实现了部分私有属性，类可以，但是这个类生生成的对象不可以
