@@ -7,3 +7,4 @@
 [PyQt5官方手册](http://pyqt.sourceforge.net/Docs/PyQt5/)
 
 [PyQt学习网站](http://www.xdbcb8.com/)
+[PyQt 基础知识]()
